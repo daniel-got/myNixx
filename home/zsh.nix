@@ -30,4 +30,5 @@
     '';
   };
   home.file.".p10k.zsh".source = ./dotfiles/p10k/fancy.zsh;
+  export PATH="/opt/homebrew/opt/postgresql@18/bin:$PATH"
 }
