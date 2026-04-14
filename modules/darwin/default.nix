@@ -67,6 +67,7 @@
       "tea"
       "ghostscript"
       "mole"
+      "postgresql"
     ];
 
     casks = [
@@ -129,4 +130,6 @@
           ${pkgs.mkalias}/bin/mkalias "$src" "/Applications/Nix Apps/$app_name"
         done
     '';
+
+
 }

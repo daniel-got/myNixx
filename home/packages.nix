@@ -65,7 +65,6 @@
     mpv
 
     # ── 11. Database ──────────────────────────────────────────────────────
-    postgresql
     openssl
     zlib
 
@@ -75,4 +74,5 @@
     docker-compose
     drawio
   ];
+
 }
