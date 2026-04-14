@@ -27,8 +27,9 @@
 
       # Load config p10k jika ada (dibuat oleh `p10k configure`, tidak dikelola Nix)
       [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
+
+      export PATH="/opt/homebrew/opt/postgresql@18/bin:$PATH"
     '';
   };
   home.file.".p10k.zsh".source = ./dotfiles/p10k/fancy.zsh;
-  export PATH="/opt/homebrew/opt/postgresql@18/bin:$PATH"
 }
