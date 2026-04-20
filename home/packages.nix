@@ -40,8 +40,6 @@
     gnumake
     cmake
 
-    # ── 7. C# / .NET ──────────────────────────────────────────────────────
-    dotnet-sdk
 
     # ── 8. Java Stack ─────────────────────────────────────────────────────
     jdk21               # JDK 21 LTS — runtime + compiler (javac, java)

@@ -88,6 +88,7 @@
       "maccy"
       "aldente"
       "cleanupbuddy"
+      "dotnet-sdk"
     ];
   };
 
