@@ -73,7 +73,7 @@
     #- 13. brews
     mas
     phpPackages.composer
-    mysql80
+    mysql84
     lazygit
     tea
     ghostscript

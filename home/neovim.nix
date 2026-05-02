@@ -1,4 +1,4 @@
-{ pkgs, ... }: {
+{ pkgs, lib, ... }: {
 
   # ──────────────────────────────────────────────────────────────────────────
   # NEOVIM
@@ -29,4 +29,8 @@
       google-java-format   # conform.nvim format-on-save
     ];
   };
+
+  # Cegah Home Manager agar tidak mencoba membuat file init.lua
+  # Ini membiarkan LazyVim Anda tetap utuh dan tidak tertimpa!
+  xdg.configFile."nvim/init.lua".enable = lib.mkForce false;
 }
