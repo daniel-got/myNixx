@@ -68,9 +68,16 @@
 
     # ── 12. Web Dev ───────────────────────────────────────────────────────
     posting
-    docker_29
-    docker-compose
     drawio
+
+    #- 13. brews
+    mas
+    phpPackages.composer
+    mysql80
+    lazygit
+    tea
+    ghostscript
+    postgresql
   ];
 
 }

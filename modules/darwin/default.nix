@@ -60,14 +60,7 @@
     };
 
     brews = [
-      "mas"
-      "composer"
-      "mysql"
-      "lazygit"
-      "tea"
-      "ghostscript"
       "mole"
-      "postgresql"
     ];
 
     casks = [
