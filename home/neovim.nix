@@ -23,6 +23,13 @@
       unzip         # Mason
       tree-sitter   # parser core
 
+      # ── Dependencies tambahan dari checkhealth ───────────────────────
+      luarocks      # Untuk lazy.nvim rocks & mason
+      cargo         # Untuk mason (install tool berbasis Rust)
+      imagemagick   # Untuk snacks.image (render gambar di terminal)
+      python3Packages.pip    # Agar mason bisa install tool Python
+      python3Packages.pynvim # Untuk fitur Python provider di Neovim
+
       # ── Java Stack untuk Neovim ────────────────────────────────────────
       jdt-language-server  # JDTLS — dipanggil nvim-jdtls
       jdk21                # Java runtime yang dipakai jdtls
