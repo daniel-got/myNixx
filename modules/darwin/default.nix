@@ -65,7 +65,7 @@
 
     brews = [
       "mole"
-      "mongodb-community" # Ini akan menginstal MongoDB Server sekaligus mongosh
+      "mongodb/brew/mongodb-community" # Harus ditulis lengkap dengan nama tap-nya
     ];
 
     casks = [
