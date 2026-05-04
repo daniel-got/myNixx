@@ -59,8 +59,13 @@
       cleanup    = "zap";
     };
 
+    taps = [
+      "mongodb/brew"
+    ];
+
     brews = [
       "mole"
+      "mongodb-community" # Ini akan menginstal MongoDB Server sekaligus mongosh
     ];
 
     casks = [
