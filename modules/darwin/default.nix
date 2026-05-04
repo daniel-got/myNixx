@@ -59,13 +59,8 @@
       cleanup    = "zap";
     };
 
-    taps = [
-      "mongodb/brew"
-    ];
-
     brews = [
       "mole"
-      "mongodb/brew/mongodb-community" # Harus ditulis lengkap dengan nama tap-nya
     ];
 
     casks = [
