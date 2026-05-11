@@ -82,6 +82,7 @@
       "aldente"
       "cleanupbuddy"
       "dotnet-sdk"
+      "postman"
     ];
   };
 
