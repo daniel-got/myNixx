@@ -83,6 +83,7 @@
       "cleanupbuddy"
       "dotnet-sdk"
       "postman"
+      "android-studio"
     ];
   };
 

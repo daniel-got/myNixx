@@ -70,6 +70,8 @@
     # ── 12. Web Dev ───────────────────────────────────────────────────────
     posting
     drawio
+    redis 
+    rabbitmq-server
 
     #- 13. brews
     mas
