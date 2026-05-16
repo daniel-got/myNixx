@@ -71,7 +71,6 @@
       "iterm2"
       "ghostty"
       "orbstack"
-      "steam"
       "chromedriver"
       "localsend"
       "betterdisplay"
