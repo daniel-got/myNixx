@@ -84,6 +84,7 @@
       "dotnet-sdk"
       "postman"
       "android-studio"
+      "xcodes"
     ];
   };
 
