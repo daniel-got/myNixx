@@ -56,6 +56,7 @@
     yazi                # file manager TUI
     btop                # monitor sistem
     jq                  # JSON processor
+    p7zip
 
     # ── 10. Fun / Media ───────────────────────────────────────────────────
     ani-cli
