@@ -82,6 +82,7 @@
     tea
     ghostscript
     postgresql
+    gdown
   ];
 
 }
