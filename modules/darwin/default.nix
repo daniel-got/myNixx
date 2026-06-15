@@ -61,6 +61,7 @@
 
     brews = [
       "mole"
+      "mysql"
     ];
 
     casks = [
