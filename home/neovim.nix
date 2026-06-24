@@ -12,6 +12,8 @@
     defaultEditor = true;
     viAlias       = true;
     vimAlias      = true;
+    withRuby      = false;
+    withPython3   = true;
 
     extraPackages = with pkgs; [
       # Core build deps (Treesitter compile parser, Mason)
@@ -34,6 +36,9 @@
       jdt-language-server  # JDTLS — dipanggil nvim-jdtls
       jdk21                # Java runtime yang dipakai jdtls
       google-java-format   # conform.nvim format-on-save
+
+      # ── PHP / Laravel Stack ────────────────────────────────────────────
+      blade-formatter      # Untuk format file blade tanpa npm
     ];
   };
 
