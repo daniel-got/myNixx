@@ -62,6 +62,8 @@
     brews = [
       "mole"
       "mysql"
+      "bjarneo/cliamp/cliamp"
+      "yt-dlp"
     ];
 
     casks = [
