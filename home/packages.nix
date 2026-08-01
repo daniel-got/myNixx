@@ -82,6 +82,7 @@
     ghostscript
     postgresql
     gdown
+    gh
   ];
 
 }
