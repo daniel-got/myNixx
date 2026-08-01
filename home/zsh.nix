@@ -29,6 +29,13 @@
       [[ ! -f ~/.p10k.zsh ]] || source ~/.p10k.zsh
 
       export PATH="/opt/homebrew/opt/postgresql@18/bin:$PATH"
+      export PG_NIX_PATH="/nix/store/vp1q6bggwbzhzz6fkwsnzrnxn58n85n3-postgresql-17.9/bin/pg_ctl"
+export PG_DATA_PATH="$HOME/.local/share/postgresql"
+
+alias pg-start="$PG_NIX_PATH -D $PG_DATA_PATH -l $PG_DATA_PATH/server.log start"
+alias pg-stop="$PG_NIX_PATH -D $PG_DATA_PATH stop"
+alias pg-restart="$PG_NIX_PATH -D $PG_DATA_PATH -l $PG_DATA_PATH/server.log restart"
+
     '';
   };
   home.file.".p10k.zsh".source = ./dotfiles/p10k/fancy.zsh;
