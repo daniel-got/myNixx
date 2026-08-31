@@ -43,8 +43,6 @@
 
     # ── 8. Java Stack ─────────────────────────────────────────────────────
     jdk21               # JDK 21 LTS — runtime + compiler (javac, java)
-    maven               # build tool berbasis XML (pom.xml)
-    gradle              # build tool modern (build.gradle)
     google-java-format  # formatter resmi gaya Google
     lombok              # @Getter, @Setter, @Builder, dll
 
@@ -59,20 +57,16 @@
     p7zip
 
     # ── 10. Fun / Media ───────────────────────────────────────────────────
-    ani-cli
     ffmpeg
-    mpv
 
     # ── 11. Database ──────────────────────────────────────────────────────
     openssl
     zlib
-    mongosh # MongoDB CLI Client
 
     # ── 12. Web Dev ───────────────────────────────────────────────────────
     posting
     drawio
-    redis 
-    rabbitmq-server
+    redis
 
     #- 13. brews
     mas
@@ -81,7 +75,6 @@
     tea
     ghostscript
     postgresql
-    gdown
     gh
   ];
 
