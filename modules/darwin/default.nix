@@ -6,6 +6,9 @@
   nixpkgs.config.allowUnfree = true;
   nix.settings = {
     experimental-features = [ "nix-command" "flakes" ];
+    
+    # Otomatis hardlink file yang identik setiap kali install/build
+    auto-optimise-store = true;
 
     # Binary cache — download binary siap pakai, tidak perlu compile dari source
     substituters = [
@@ -17,6 +20,14 @@
       "nix-community.cachix.org-1:mB9FSh9qf2dCimDSUo8Zy7bkq5CX+/rkCWyvRCUSeBc="
     ];
   };
+
+  # Otomatis jalankan nix-store --optimise secara berkala di background
+  nix.optimise.automatic = true;
+
+  # (Opsional) Otomatis jalankan garbage collection tiap minggu
+  nix.gc.automatic = true;
+  nix.gc.interval = { Weekday = 0; Hour = 2; Minute = 0; };
+  nix.gc.options = "--delete-older-than 14d";
 
   system.stateVersion      = 6;
   nixpkgs.hostPlatform     = "aarch64-darwin";
@@ -84,6 +95,7 @@
       "aldente"
       "cleanupbuddy"
       "dotnet-sdk"
+      "keycastr"
     ];
   };
 
