@@ -73,8 +73,6 @@
     brews = [
       "mole"
       "mysql"
-      "bjarneo/cliamp/cliamp"
-      "yt-dlp"
     ];
 
     casks = [
@@ -86,7 +84,6 @@
       "ghostty"
       "orbstack"
       "chromedriver"
-      "localsend"
       "betterdisplay"
       "linearmouse"
       "raycast"
@@ -94,7 +91,6 @@
       "maccy"
       "aldente"
       "cleanupbuddy"
-      "dotnet-sdk"
       "keycastr"
     ];
   };
