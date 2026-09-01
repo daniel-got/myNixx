@@ -73,7 +73,8 @@
     brews = [
       "mole"
       "mysql"
-      "xcodesorg/made/xcodes"
+      "kdoctor"
+      "cocoapods"
     ];
 
     casks = [
