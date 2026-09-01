@@ -94,6 +94,7 @@
       "aldente"
       "cleanupbuddy"
       "keycastr"
+      "android-commandlinetools"
     ];
   };
 
