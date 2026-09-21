@@ -75,7 +75,6 @@
     tea
     ghostscript
     postgresql_17
-    postgresql_17.lib
     gh
   ];
 

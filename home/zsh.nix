@@ -33,10 +33,11 @@
 # export PG_DATA_PATH="$HOME/.local/share/postgresql"
 
     export PGDATA="$HOME/.local/share/postgresql"
-    alias pg-start="pg_ctl -l \$PGDATA/server.log start"
-    alias pg-stop="pg_ctl stop"
-    alias pg-status="pg_ctl status"
-    alias pg-restart="pg_ctl -l \$PGDATA/server.log restart"
+    alias pg_ctl="${pkgs.postgresql_17}/bin/pg_ctl"
+    alias pg-start="${pkgs.postgresql_17}/bin/pg_ctl -l \$PGDATA/server.log start"
+    alias pg-stop="${pkgs.postgresql_17}/bin/pg_ctl stop"
+    alias pg-status="${pkgs.postgresql_17}/bin/pg_ctl status"
+    alias pg-restart="${pkgs.postgresql_17}/bin/pg_ctl -l \$PGDATA/server.log restart"
     '';
   };
   home.file.".p10k.zsh".source = ./dotfiles/p10k/fancy.zsh;
