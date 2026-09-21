@@ -74,7 +74,8 @@
     lazygit
     tea
     ghostscript
-    postgresql
+    postgresql_17
+    postgresql_17.lib
     gh
   ];
 
