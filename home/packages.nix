@@ -76,6 +76,11 @@
     ghostscript
     postgresql_17
     gh
+
+    #-- 14 DevOPs
+    podman
+podman-compose
+
   ];
 
 }
