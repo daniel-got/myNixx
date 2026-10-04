@@ -31,6 +31,7 @@
 
     # ── 4. PHP ────────────────────────────────────────────────────────────
     php
+    phpmyadmin
 
     # ── 5. Python ─────────────────────────────────────────────────────────
     python3
@@ -77,9 +78,9 @@
     postgresql_17
     gh
 
-    #-- 14 DevOPs
-    podman
-podman-compose
+    #── 14. DevOps ────────────────────────────────────────────────────────
+    podman              # container engine (Docker-compatible, rootless)
+    podman-compose      # multi-container orchestration
 
   ];
 
