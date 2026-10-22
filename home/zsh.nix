@@ -11,6 +11,7 @@
       ls = "eza --icons";
       ll = "eza -l --icons --git -a";
       lt = "eza --tree --level=2 --icons";
+      pma = "php -S localhost:8000 -t /opt/homebrew/share/phpmyadmin";
     };
 
     # ── Oh My Zsh ───────────────────────────────────────────────────────
