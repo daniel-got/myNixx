@@ -77,6 +77,7 @@
       "cocoapods"
       "phpmyadmin"
       "pnpm"
+      "lazysql"
     ];
 
     casks = [
