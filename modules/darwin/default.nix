@@ -78,6 +78,7 @@
       "phpmyadmin"
       "pnpm"
       "lazysql"
+      "xclip"
     ];
 
     casks = [
