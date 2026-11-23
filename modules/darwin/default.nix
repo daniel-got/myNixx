@@ -99,6 +99,7 @@
       "cleanupbuddy"
       "keycastr"
       "android-commandlinetools"
+      "skim"
     ];
   };
 

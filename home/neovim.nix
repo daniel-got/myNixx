@@ -39,6 +39,9 @@
 
       # ── PHP / Laravel Stack ────────────────────────────────────────────
       blade-formatter      # Untuk format file blade tanpa npm
+
+      #latec
+      texlab
     ];
   };
 

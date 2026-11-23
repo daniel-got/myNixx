@@ -81,6 +81,9 @@
     podman              # container engine (Docker-compatible, rootless)
     podman-compose      # multi-container orchestration
 
+    # 15. latex
+    texliveFull
+
   ];
 
 }
