@@ -1,33 +1,39 @@
 { pkgs, ... }: {
 
+  # Tool CLI yang punya modul Home Manager diaktifkan di sini,
+  # sehingga paket + integrasi zsh-nya dikelola otomatis (jangan taruh lagi di home.packages).
+  programs = {
+    fzf     = { enable = true; enableZshIntegration = true; };
+    eza     = { enable = true; enableZshIntegration = true; icons = "auto"; git = true; };
+    bat.enable     = true;
+    yazi           = { enable = true; enableZshIntegration = true; shellWrapperName = "y"; };
+    gh.enable      = true;
+    lazygit.enable = true;
+    zoxide         = { enable = true; enableZshIntegration = true; options = [ "--cmd cd" ]; };
+  };
+
   home.packages = with pkgs; [
 
     # ── 1. Shell Utils & Search ───────────────────────────────────────────
     zsh-powerlevel10k  # tema zsh (di-source di zsh.nix)
-    meslo-lgs-nf       # font untuk p10k
     ripgrep            # rg — grep yang cepat
     fd                 # find yang lebih enak
-    fzf                # fuzzy finder
     tldr               # ringkasan man page
     wget
     curl
     unzip
-    delta              # diff viewer yang lebih baik
     glow               # render markdown di terminal
     fastfetch
     aria2
     smartmontools
 
-
-    # ── 2. Golang ─────────────────────────────────────────────────────────
+    # ── 2. Golang (go tetap di sini untuk CLI terminal; gopls, delve, dll di neovim.nix) ──
     go
-    gopls              # Go LSP
-    delve
-    # Go debugger
 
     # ── 3. Node.js / Web ──────────────────────────────────────────────────
     nodejs_22
     yarn
+    pnpm
 
     # ── 4. PHP ────────────────────────────────────────────────────────────
     php
@@ -40,7 +46,6 @@
     gnumake
     cmake
 
-
     # ── 8. Java Stack ─────────────────────────────────────────────────────
     jdk21               # JDK 21 LTS — runtime + compiler (javac, java)
     google-java-format  # formatter resmi gaya Google
@@ -48,10 +53,6 @@
 
     # ── 9. Linux-like Tools ───────────────────────────────────────────────
     coreutils
-    eza                 # ls modern
-    bat                 # cat dengan syntax highlight
-    zoxide              # cd cerdas (integration di default.nix)
-    yazi                # file manager TUI
     btop                # monitor sistem
     jq                  # JSON processor
     p7zip
@@ -62,6 +63,7 @@
     # ── 11. Database ──────────────────────────────────────────────────────
     openssl
     zlib
+    lazysql
 
     # ── 12. Web Dev ───────────────────────────────────────────────────────
     posting
@@ -71,11 +73,9 @@
     #- 13. brews
     mas
     phpPackages.composer
-    lazygit
     tea
     ghostscript
     postgresql_17
-    gh
 
     #── 14. DevOps ────────────────────────────────────────────────────────
     podman              # container engine (Docker-compatible, rootless)

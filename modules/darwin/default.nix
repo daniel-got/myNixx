@@ -76,9 +76,6 @@
       "kdoctor"
       "cocoapods"
       "phpmyadmin"
-      "pnpm"
-      "lazysql"
-      "xclip"
     ];
 
     casks = [
@@ -112,8 +109,7 @@
     liberation_ttf
     inter
     ubuntu-classic
-    fira-code
-    jetbrains-mono
+    meslo-lgs-nf
     noto-fonts
     noto-fonts-cjk-sans
     noto-fonts-color-emoji

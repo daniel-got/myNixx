@@ -8,8 +8,5 @@
     # ── btop ─────────────────────────────────────────────────────────────
     "btop/btop.conf".source = ./dotfiles/btop/btop.conf;
 
-    # ── neofetch ──────────────────────────────────────────────────────────
-    "neofetch/config.conf".source = ./dotfiles/neofetch/config.conf;
-
   };
 }
