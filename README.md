@@ -310,3 +310,19 @@ Bagian ini merangkum kasus-kasus nyata yang pernah terjadi di mesin ini, mengapa
      :Lazy clean
      ```
      Perintah itu akan menyapu bersih folder plugin yang sudah tidak terdaftar lagi di konfigurasi aktifmu.
+
+---
+
+### Kasus 6: `Existing file '/Users/dniel/.config/<app>/...' would be clobbered` Saat Mengaktifkan Modul `programs.<name>` Baru
+* **Gejala**: Kamu baru saja mengaktifkan sebuah **Home Manager Program Module (`programs.<name>`)** (misalnya `programs.gh.enable = true`), lalu saat `darwin-rebuild switch` memasuki tahap `Activating checkLinkTargets`, proses berhenti dengan pesan:
+  ```text
+  Existing file '/Users/dniel/.config/gh/config.yml' would be clobbered
+  ```
+* **Mengapa ini terjadi & bagaimana sudah ditangani?**
+  Ketika sebuah aplikasi sebelumnya pernah dijalankan sebagai binary biasa, ia sering membuat file konfigurasi default biasa di dalam `~/.config/`. Saat kamu beralih mengaktifkan modul `programs.<name>`, Home Manager ingin mengganti file tersebut dengan symlink ke `/nix/store/`. Demi keamanan, Home Manager secara default menolak menimpa file biasa yang sudah ada.
+  Di [flake.nix](./flake.nix#L36), kita kini sudah menambahkan pengaman global:
+  ```nix
+  home-manager.backupFileExtension = "backup";
+  ```
+  Dengan baris tersebut, setiap kali modul Home Manager baru menemukan file konfigurasi lama yang menghalangi symlink-nya, Home Manager akan otomatis menggeser file lama menjadi `*.backup` (misalnya `config.yml.backup`) dan memasang symlink Nix Store tanpa gagal lagi.
+
