@@ -156,6 +156,12 @@ Misalkan kamu mulai mengerjakan proyek **Rust** atau **Kotlin** dan ingin mengak
 3. **Langkah 3 — Rebuild & Verifikasi**:
    Jalankan `sudo darwin-rebuild switch --flake ~/.config/nix#mac`, lalu buka Neovim dan cek dengan `:lua print(vim.fn.exepath("rust-analyzer"))`. Jika output-nya menunjuk ke `/nix/store/...`, berarti LSP barumu sudah terpasang murni dari Nix!
 
+> [!NOTE]
+> **Contoh Nyata untuk Pengembangan Embedded (PlatformIO + `clangd`):**
+> Untuk ekosistem mikrokontroler seperti PlatformIO, dokumentasi resminya menyarankan skrip imperatif `get-platformio.py` yang membuat `venv` di `~/.platformio/penv`. Di lingkungan Nix, `venv` tersebut rentan putus apabila `python3` di `/nix/store` naik versi dan generasi lama dibersihkan oleh `nix.gc`. Karena itu, kita memisahkan dua perannya sesuai [ADR-0001](../docs/adr/0001-full-nix-neovim-toolchain-without-mason.md) dan [ADR-0002](../docs/adr/0002-prioritize-nixpkgs-and-home-manager-modules-over-homebrew.md):
+> - CLI `platformio` (`pio`, `platformio`, `piodebuggdb`) dipasang deklaratif di **User Profile Packages (`home.packages`)** ([home/packages.nix](./home/packages.nix)) untuk dijalankan dari terminal, sementara toolchain cross-compiler dan SDK board tetap diunduh dinamis oleh `pio run` ke `~/.platformio/packages/`.
+> - Paket `clang-tools` (`clangd`, `clang-tidy`, `clang-format`) dimasukkan ke **Isolated Wrapper PATH (`extraPackages`)** ([home/neovim.nix](./home/neovim.nix)), lalu dihubungkan ke cross-compiler PlatformIO lewat flag `--query-driver` di konfigurasi LSP Neovim (lihat panduan alur kerjanya di [README Neovim](../nvim/README.md)).
+
 ---
 
 ### Skenario C: Menginstal atau Menghapus Aplikasi GUI macOS

@@ -45,6 +45,7 @@
     gcc
     gnumake
     cmake
+    platformio
 
     # ── 8. Java Stack ─────────────────────────────────────────────────────
     jdk21               # JDK 21 LTS — runtime + compiler (javac, java)

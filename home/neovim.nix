@@ -30,6 +30,9 @@
       lazygit       # Snacks.lazygit
       fzf
 
+      # ── C / C++ ────────────────────────────────────────────────────────
+      clang-tools   # clangd, clang-tidy, clang-format
+
       # ── Lua & Shell ──────────────────────────────────────────────────
       lua-language-server
       stylua
