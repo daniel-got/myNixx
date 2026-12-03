@@ -76,6 +76,7 @@
       "kdoctor"
       "cocoapods"
       "phpmyadmin"
+      "railway"
     ];
 
     casks = [
